@@ -1,0 +1,6 @@
+17-Timestamp: 2026-05-04 10:12:45
+18-
+19-[INFO] Firewall rules loaded
+20-[INFO] Snort IDS starting up...
+21-
+22:# Step #6: Configure output plugins

@@ -1,0 +1,57 @@
+===============================
+        LOGPEEK DEMO FILE
+===============================
+
+This file simulates system logs and configuration output
+for testing the LogPeek CLI tool.
+
+--------------------------------
+[INFO] System boot sequence initiated
+[INFO] Kernel loaded successfully
+[INFO] Network interfaces initialized
+
+[WARN] Unusual login attempt detected
+Source IP: 192.168.56.101
+User: root
+Status: failed authentication
+Timestamp: 2026-05-04 10:12:45
+
+[INFO] Firewall rules loaded
+[INFO] Snort IDS starting up...
+
+# Step #6: Configure output plugins
+output unified2: filename merged.log, limit 128, nostamp, mpls_event_types
+output alert_unified2: filename snort.alert, limit 128, nostamp
+output log_tcpdump: tcpdump.log
+output syslog: LOG_AUTH LOG_ALERT
+
+[INFO] Snort initialization complete
+
+--------------------------------
+[ERROR] Disk usage threshold exceeded
+Partition: /var
+Usage: 92%
+
+[WARN] Multiple failed SSH login attempts detected
+Source IP: 10.0.0.23
+Attempts: 7
+Action: Temporary IP block applied
+
+[INFO] Backup process started
+Backup target: /backup/system/
+Status: in progress
+
+[INFO] Backup completed successfully
+
+--------------------------------
+[CRITICAL] Suspicious process detected
+Process name: netcat
+PID: 2245
+User: unknown
+Action: flagged by IDS
+
+[INFO] System monitoring continues normally
+
+===============================
+        END OF LOG FILE
+===============================
